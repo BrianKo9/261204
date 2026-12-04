@@ -25,8 +25,20 @@ git clone https://github.com/BrianKo9/261204.git
 cd 261204
 ```
 
+## 오늘의 실습 (2026-12-04)
+
+### GitHub 사용법
+
+로컬 폴더를 GitHub 저장소와 연결하고, 변경 내용을 올리는 과정을 실습합니다.
+
+1. `git init`으로 로컬 저장소 만들기
+2. `git remote add origin <주소>`로 GitHub 저장소 연결하기
+3. `gh auth login`으로 GitHub 계정 로그인하기
+4. `git add`, `git commit`으로 변경 내용 저장하기
+5. `git push`로 GitHub에 올리기
+
 ## 기록
 
 | 날짜 | 내용 |
 | --- | --- |
-| 2026-12-04 | 저장소 생성 |
+| 2026-12-04 | 저장소 생성, GitHub 사용법 실습 |
